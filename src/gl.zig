@@ -1,3 +1,4 @@
+/// stripped and taken from https://github.com/zig-gamedev/zopengl
 const std = @import("std");
 
 pub const Byte = i8;
@@ -1034,8 +1035,8 @@ pub const token = enum(c_int) {
     depth_buffer_bit = 0x100,
     stencil_buffer_bit = 0x400,
     color_buffer_bit = 0x4000,
-    false = 0x0,
-    true = 0x1,
+    @"false" = 0x0,
+    @"true" = 0x1,
     points = 0x0,
     lines = 0x1,
     line_loop = 0x2,
@@ -1432,7 +1433,7 @@ pub const token = enum(c_int) {
     int_vec2 = 0x8B53,
     int_vec3 = 0x8B54,
     int_vec4 = 0x8B55,
-    bool = 0x8B56,
+    @"bool" = 0x8B56,
     bool_vec2 = 0x8B57,
     bool_vec3 = 0x8B58,
     bool_vec4 = 0x8B59,
